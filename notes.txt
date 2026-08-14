@@ -1,0 +1,9 @@
+REACT helps us create websites easier
+1. it is more natural, it helps us create the element we want and give it to react and it will display on the websites
+2. it helps us find errors easier
+3. we can insert js code into elements
+
+
+1.Fragment groups two elements together, so we can return it from function
+but it won't insert extra div
+2. props make our component reusable(refer chatbot.html-ChatMessage())
